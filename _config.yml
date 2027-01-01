@@ -16,8 +16,8 @@ name: &name "Jin Chern Cheong"
 description: &description "Biomedical Engineering undergraduate at the University of South Florida with interests in medical devices, biomechanics, robotics, and rehabilitation engineering."
 
 url: "https://jinchernc.github.io"
-baseurl: "/jincherncheong.github.io"
-repository: "JinChernC/jincherncheong.github.io"
+baseurl: ""
+repository: "JinChernC/jinchernc.github.io"
 
 # Site Author
 author:
@@ -26,7 +26,7 @@ author:
   name: "Jin Chern Cheong"
   pronouns:
   bio: "Biomedical Engineering"
-  location:
+  location: "United States"
   employer: "University of South Florida"
   uri:
   email: "cheongjinchern@gmail.com"
