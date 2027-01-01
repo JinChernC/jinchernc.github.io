@@ -4,50 +4,56 @@ title: "About"
 author_profile: true
 ---
 
-I am currently pursuing a Bachelor of Science in Biomedical Engineering at the University of South Florida (USF). My interest in biomedical engineering stems from the opportunity to combine engineering principles with medicine to address challenges in healthcare.
+I am pursuing a Bachelor of Science in Biomedical Engineering at the University of South Florida (USF). My academic and professional interests include medical device development, biomechanics, rehabilitation engineering, and biomedical robotics.
 
-My academic interests include medical device development, biomechanics, rehabilitation engineering, and biomedical robotics. I am particularly interested in designing technologies that improve mobility, support rehabilitation, and enhance quality of life.
-
-I enjoy taking ideas from initial concepts to working prototypes through computer-aided design (CAD), 3D printing, programming, and experimental testing. I am also interested in exploring biomaterials, tissue engineering, and computational applications in medicine.
+I enjoy working through the engineering design process, from developing initial concepts and creating computer-aided designs to building and testing functional prototypes. I am particularly interested in applying engineering principles to improve human mobility, support rehabilitation, and develop accessible healthcare technologies.
 
 ## Research
 
-**ZIPBUD — Gamification of Range of Motion Exercises**
+**ZIPBUD — Gamification of Range of Motion Exercises**<br>
+*Undergraduate Researcher · STAR Lab · Fall 2026 – Present*
 
-I am currently involved in undergraduate research at the STAR Lab under the supervision of [Dr. Byeol (Star) Kim](https://www.usf.edu/engineering/bme/faculty-staff/byeol-kim.aspx) at the University of South Florida.
+I conduct research under the supervision of Dr. Byeol (Star) Kim at the University of South Florida. My work focuses on ZIPBUD, a motion-controlled game that incorporates physical movement into interactive gameplay.
 
-My research focuses on ZIPBUD, a motion-controlled game that incorporates physical movement into interactive gameplay. The project explores how gamification and avatar customization can influence user engagement during range of motion exercises.
+The study investigates how avatar characteristics influence user engagement during range of motion exercises. My responsibilities include conducting experimental sessions, collecting and analyzing data, reviewing scientific literature, and testing the research system.
+
+I also contribute to manuscript preparation, including the introduction and the data collection and statistical analysis components of the methods section.
 
 ## Selected Projects
 
-**Pulsito — Smart Fidget Device**  
+**Pulsito — Smart Fidget Device**<br>
 *SOLIDWORKS · 3D Printing · Product Design · Rapid Prototyping*
 
-As the design lead for Pulsito, I designed the physical housing of a handheld device that monitors heart rate and finger pressure, guides users through breathing exercises, and displays sensor readings on a live web dashboard.
+As design lead, I developed the physical housing of a handheld device that monitors heart rate and finger pressure, guides users through breathing exercises, and displays sensor readings on a live web dashboard.
 
-Using SOLIDWORKS and iterative 3D printing, I developed an ambidextrous design that allowed users to operate the dial without repositioning their grip. I also coordinated prototyping and design revisions to accommodate the electronic components.
+Using SOLIDWORKS and iterative 3D printing, I designed an ambidextrous enclosure that allows users to operate the dial without repositioning their grip. I coordinated prototype testing and design revisions to accommodate the electronic components while maintaining user comfort.
 
 Our team developed a working prototype within eight weeks on a $100 budget and earned **second place at SHPE Build Labs**.
 
-**Sick Panda Follower — Autonomous Object-Following Robot**  
+**Sick Panda Follower — Autonomous Object-Following Robot**<br>
 *Arduino · C++ · Ultrasonic Sensing · Motor Control*
 
-I developed the control software for an interactive robot designed to follow a bamboo stick using ultrasonic distance measurements.
+As software lead for an EGN 3000L engineering design project, I developed the control software for an interactive robot that follows a bamboo stick using ultrasonic distance measurements.
 
-The robot integrates motor control, distance-based navigation, LED indicators, and audio feedback to simulate a panda recovering as it approaches its target. The project allowed me to explore embedded programming, sensor integration, and robotic behavior.
+I programmed the robot's navigation, motor control, LED indicators, and audio feedback. The robot responds to changes in distance by adjusting its movement and gradually dimming its indicators to simulate a panda recovering as it approaches its target.
+
+**[Roomie](https://roomie-peach.vercel.app/) — HackJam 2026**<br>
+*Front-End Development · Web Development*
+
+I collaborated with a multidisciplinary team to develop Roomie during HackJam 2026. I was responsible for building the application's front end and implementing its user-facing interface.
 
 ## Involvement & Service
 
 I am a member of the Society of Hispanic Professional Engineers (SHPE), Biomedical Engineering Society (BMES), and Institute of Electrical and Electronics Engineers (IEEE).
 
-I have also participated in HackJam and SHPE Build Labs, where I gained experience collaborating with multidisciplinary teams to develop solutions within project constraints.
+I tutor high school students in mathematics and science, including Honors Algebra I and II, Geometry, Chemistry, Biology, and AP Precalculus. I have also supported students preparing for the SAT through Schoolhouse's SAT Math Bootcamp.
 
-Beyond engineering, I am involved in tutoring and volunteering, supporting others through education and community engagement.
+My community involvement includes teaching robotics and coding to children at the link, volunteering during Adum K–8 Magnet School's Academically Gifted Program field trip, and participating in Roland Park K–8 School's Great American Teach-In.
 
 ## Get in Touch
 
 I welcome opportunities to participate in undergraduate research, collaborate on engineering projects, and connect with students, researchers, and professionals in biomedical engineering and related fields.
 
-I am also interested in mentorship opportunities that support my academic and professional development.
+I am also interested in connecting with experienced professionals who can offer mentorship and guidance as I explore research and development in healthcare technology.
 
 You can reach me by [email](mailto:{{ site.author.email }}), connect with me on [LinkedIn](https://www.linkedin.com/in/{{ site.author.linkedin }}/), or explore my work on [GitHub](https://github.com/{{ site.author.github }}).
