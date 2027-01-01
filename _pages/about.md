@@ -13,11 +13,11 @@ I enjoy working through the engineering design process, from developing initial 
 **ZIPBUD — Gamification of Range of Motion Exercises**<br>
 *Undergraduate Researcher · STAR Lab · Fall 2026 – Present*
 
-I conduct research under the supervision of Dr. Byeol (Star) Kim at the University of South Florida. My work focuses on ZIPBUD, a motion-controlled game that incorporates physical movement into interactive gameplay.
+I conduct undergraduate research in Dr. Byeol (Star) Kim's STAR Lab at the University of South Florida. My work focuses on ZIPBUD, a motion-controlled game that uses webcam-based movement tracking to gamify range of motion exercises.
 
-The study investigates how avatar characteristics influence user engagement during range of motion exercises. My responsibilities include conducting experimental sessions, collecting and analyzing data, reviewing scientific literature, and testing the research system.
+The study investigates how avatar characteristics influence user engagement during these exercises. I review scientific literature, test the research system, and prepare experimental procedures for upcoming participant sessions and data analysis.
 
-I also contribute to manuscript preparation, including the introduction and the data collection and statistical analysis components of the methods section.
+I also contribute to the preparation of a research manuscript, including much of the introduction and the data collection and data analysis subsections of the methods.
 
 ## Selected Projects
 
@@ -38,17 +38,21 @@ As software lead for an EGN 3000L engineering design project, I developed the co
 I programmed the robot's navigation, motor control, LED indicators, and audio feedback. The robot responds to changes in distance by adjusting its movement and gradually dimming its indicators to simulate a panda recovering as it approaches its target.
 
 **[Roomie](https://roomie-peach.vercel.app/) — HackJam 2026**<br>
-*Front-End Development · Web Development*
+*React · TypeScript · Tailwind CSS · Vite · Responsive Web Design*
 
-I collaborated with a multidisciplinary team to develop Roomie during HackJam 2026. I was responsible for building the application's front end and implementing its user-facing interface.
+I developed the front end of Roomie, a student-focused web application designed to help college students find compatible roommates and off-campus housing based on their budget, location, move-in dates, and lifestyle preferences.
+
+Working with a team during HackJam 2026, I built a responsive interface that allows users to explore roommate profiles, compare housing preferences, and express interest in potential roommates across desktop and mobile devices.
+
+[Live Demo](https://roomie-peach.vercel.app/) · [GitHub Repository](https://github.com/chetansharma6/Roomie-Roomate-Search)
 
 ## Involvement & Service
 
 I am a member of the Society of Hispanic Professional Engineers (SHPE), Biomedical Engineering Society (BMES), and Institute of Electrical and Electronics Engineers (IEEE).
 
-I tutor high school students in mathematics and science, including Honors Algebra I and II, Geometry, Chemistry, Biology, and AP Precalculus. I have also supported students preparing for the SAT through Schoolhouse's SAT Math Bootcamp.
+I tutor high school students in mathematics and science, including Honors Algebra I and II, Geometry, Chemistry, Biology, and AP Precalculus. I have also served as a tutor for Schoolhouse's SAT Math Bootcamp, helping students prepare for the mathematics section of the SAT.
 
-My community involvement includes teaching robotics and coding to children at the link, volunteering during Adum K–8 Magnet School's Academically Gifted Program field trip, and participating in Roland Park K–8 School's Great American Teach-In.
+My community involvement includes teaching robotics and coding to children at a summer camp, volunteering during Adum K–8 Magnet School's Academically Gifted Program field trip, and participating in Roland Park K–8 School's Great American Teach-In.
 
 ## Get in Touch
 
